@@ -27,10 +27,10 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        /*btnLogin.setOnClickListener(v -> {
+        btnLogin.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this,
                     LoginActivity.class);
             startActivity(intent);
-        });*/
+        });
     }
 }
